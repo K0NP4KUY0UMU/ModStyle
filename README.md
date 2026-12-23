@@ -38,14 +38,3 @@ Scaling the learned offsets and Cayley generators by a single scalar $s \ge 0$ s
 ## License
 
 This repository is released under the [MIT License](LICENSE).
-
-## Citation
-
-```bibtex
-@article{modstyle2026,
-  title   = {ModStyle: Noise-Conditioned Modulation Fields for Single-Reference Stylization in MM-DiTs},
-  author  = {Anonymous Authors},
-  journal = {IEEE Transactions on Multimedia},
-  year    = {2026}
-}
-```
