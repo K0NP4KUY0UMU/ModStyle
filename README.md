@@ -34,8 +34,6 @@ Scaling the learned offsets and Cayley generators by a single scalar $s \ge 0$ s
 ## Release Plan
 
 - [ ] Modular FLUX.1-dev training and inference code
-- [ ] Pretrained style checkpoints
-- [ ] Evaluation scripts
 
 ## License
 
